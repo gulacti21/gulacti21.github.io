@@ -160,3 +160,6 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+
+# Çıraktan Patrona (com.gulacti.cirakpatron) - Google AdMob
+google.com, pub-7770812024782019, DIRECT, f08c47fec0942fa0
